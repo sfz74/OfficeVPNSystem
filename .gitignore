@@ -1,0 +1,35 @@
+# Maven Build Output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Local Maven Setup
+.maven/
+
+# H2 Database Local Files
+data/
+
+# Local Database Credentials
+db.properties
+
+# IDE Configuration
+.idea/
+*.iml
+*.iws
+.settings/
+.classpath
+.project
+.factorypath
+.vscode/
+
+# System / OS Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.log
